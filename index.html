@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notion Task Tracker - Chrome Extension</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="app">
+        <header class="header">
+            <div class="container">
+                <h1 class="logo">
+                    <span class="notion-icon">📋</span>
+                    Notion Task Tracker
+                </h1>
+                <nav class="nav">
+                    <a href="#home" class="nav-link active" data-page="home">Home</a>
+                    <a href="#privacy" class="nav-link" data-page="privacy">Privacy Policy</a>
+                    <a href="#terms" class="nav-link" data-page="terms">Terms of Use</a>
+                </nav>
+            </div>
+        </header>
+
+        <main class="main">
+            <div class="container">
+                <!-- Home Page -->
+                <section id="home" class="page active">
+                    <div class="hero">
+                        <h2>Manage Your Tasks Directly in Notion</h2>
+                        <p>A simple Chrome extension that transforms your Notion databases into powerful todo and task tracking systems.</p>
+                        
+                        <div class="features">
+                            <div class="feature-card">
+                                <div class="feature-icon">🔗</div>
+                                <h3>Direct Notion Integration</h3>
+                                <p>Connect directly to your Notion databases without intermediaries</p>
+                            </div>
+                            <div class="feature-card">
+                                <div class="feature-icon">⚡</div>
+                                <h3>Real-time Updates</h3>
+                                <p>See changes instantly as you update your tasks</p>
+                            </div>
+                            <div class="feature-card">
+                                <div class="feature-icon">🔒</div>
+                                <h3>Privacy First</h3>
+                                <p>Your data stays between you and Notion - we don't store anything</p>
+                            </div>
+                        </div>
+
+                        <div class="cta-section">
+                            <h3>Get Started</h3>
+                            <ol class="steps">
+                                <li>Install the Chrome extension from the Chrome Web Store</li>
+                                <li>Connect your Notion account using your API token</li>
+                                <li>Select the database you want to use for task tracking</li>
+                                <li>Start managing your tasks efficiently!</li>
+                            </ol>
+                            <button class="cta-button" id="installExtension">
+                                Install Extension
+                            </button>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Privacy Policy Page -->
+                <section id="privacy" class="page">
+                    <div class="content">
+                        <h2>Privacy Policy</h2>
+                        <p class="updated">Last updated: December 16, 2025</p>
+                        
+                        <h3>Data Collection and Use</h3>
+                        <p>The Notion Task Tracker Chrome extension is designed with privacy as a core principle. We do not collect, store, or process any of your personal data.</p>
+                        
+                        <h3>Communication with Notion</h3>
+                        <p>All communication occurs directly between your browser and Notion's servers. When you use this extension:</p>
+                        <ul>
+                            <li>Your Notion API token is stored locally in your browser's extension storage</li>
+                            <li>Requests are sent directly to Notion's API endpoints</li>
+                            <li>No data passes through our servers or any third-party services</li>
+                            <li>We do not have access to your Notion databases or any content</li>
+                        </ul>
+                        
+                        <h3>Local Storage</h3>
+                        <p>The only data stored locally in your browser is:</p>
+                        <ul>
+                            <li>Your Notion API integration token (encrypted)</li>
+                            <li>Your selected database preferences</li>
+                            <li>UI settings and preferences</li>
+                        </ul>
+                        <p>This data never leaves your browser and can be cleared at any time.</p>
+                        
+                        <h3>No Analytics or Tracking</h3>
+                        <p>We do not use any analytics, tracking, or monitoring services. We do not track how you use the extension or what tasks you manage.</p>
+                        
+                        <h3>Data Security</h3>
+                        <p>Your API token is stored securely using Chrome's extension storage APIs. We recommend regularly rotating your Notion API tokens and following Notion's security best practices.</p>
+                        
+                        <h3>Contact</h3>
+                        <p>If you have any privacy concerns or questions, please contact us through our GitHub repository.</p>
+                    </div>
+                </section>
+
+                <!-- Terms of Use Page -->
+                <section id="terms" class="page">
+                    <div class="content">
+                        <h2>Terms of Use</h2>
+                        <p class="updated">Last updated: December 16, 2025</p>
+                        
+                        <h3>Acceptance of Terms</h3>
+                        <p>By installing and using the Notion Task Tracker Chrome extension, you agree to these terms of use.</p>
+                        
+                        <h3>Limited Liability</h3>
+                        <p>This extension is provided "as is" without any warranties, express or implied. We are not liable for any damages arising from the use of this extension, including but not limited to:</p>
+                        <ul>
+                            <li>Data loss or corruption</li>
+                            <li>Unauthorized access to your Notion account</li>
+                            <li>Service interruptions or downtime</li>
+                            <li>Any indirect, incidental, or consequential damages</li>
+                        </ul>
+                        
+                        <h3>Your Responsibilities</h3>
+                        <p>You are responsible for:</p>
+                        <ul>
+                            <li>Keeping your Notion API token secure and confidential</li>
+                            <li>Properly configuring your Notion databases</li>
+                            <li>Backing up your important data</li>
+                            <li>Complying with Notion's terms of service</li>
+                        </ul>
+                        
+                        <h3>Service Availability</h3>
+                        <p>This extension depends on Notion's API availability. We do not guarantee continuous service and are not responsible for Notion service outages.</p>
+                        
+                        <h3>Intellectual Property</h3>
+                        <p>This extension is released under an open-source license. The code is available for review and contribution in our public repository.</p>
+                        
+                        <h3>Termination</h3>
+                        <p>You may stop using the extension at any time. We reserve the right to terminate or suspend the extension at our discretion.</p>
+                        
+                        <h3>Changes to Terms</h3>
+                        <p>We may update these terms occasionally. Continued use of the extension constitutes acceptance of any changes.</p>
+                        
+                        <h3>Governing Law</h3>
+                        <p>These terms are governed by the laws of the jurisdiction in which the developers are located.</p>
+                    </div>
+                </section>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="credits">
+                        <p>&copy; 2025 Notion Task Tracker. Open Source Project.</p>
+                        <p class="attribution">
+                            Initial development by <a href="https://opencode.ai" target="_blank">OpenCode</a> (Big Pickle model) 
+                            and <a href="https://github.com/sebastian-nieciecki" target="_blank">Sebastian Nieciecki</a> 
+                            from <a href="https://wilkore.com" target="_blank">Wilkore</a>
+                        </p>
+                    </div>
+                    <div class="footer-links">
+                        <a href="https://github.com/wilkore/notion-task-tracker" target="_blank">GitHub</a>
+                        <a href="#privacy" data-page="privacy">Privacy</a>
+                        <a href="#terms" data-page="terms">Terms</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
